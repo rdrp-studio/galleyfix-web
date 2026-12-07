@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GALLEYFIX · Avitaillement et cuisine à bord</title>
+<meta name="description" content="GALLEYFIX calcule les courses de chaque croisière selon l&#x27;équipage et les jours, planifie les repas, suit la cambuse du bateau et garde vos recettes du bord. Sans compte, hors ligne.">
+<link rel="canonical" href="https://www.rdrp-studio.com/galleyfix-web/fr.html">
+<link rel="alternate" hreflang="es" href="https://www.rdrp-studio.com/galleyfix-web/index.html"><link rel="alternate" hreflang="en" href="https://www.rdrp-studio.com/galleyfix-web/en.html"><link rel="alternate" hreflang="de" href="https://www.rdrp-studio.com/galleyfix-web/de.html"><link rel="alternate" hreflang="fr" href="https://www.rdrp-studio.com/galleyfix-web/fr.html"><link rel="alternate" hreflang="it" href="https://www.rdrp-studio.com/galleyfix-web/it.html"><link rel="alternate" hreflang="pt" href="https://www.rdrp-studio.com/galleyfix-web/pt.html"><link rel="alternate" hreflang="x-default" href="https://www.rdrp-studio.com/galleyfix-web/index.html">
+<meta property="og:title" content="GALLEYFIX · Avitaillement et cuisine à bord">
+<meta property="og:description" content="GALLEYFIX calcule les courses de chaque croisière selon l&#x27;équipage et les jours, planifie les repas, suit la cambuse du bateau et garde vos recettes du bord. Sans compte, hors ligne.">
+<meta property="og:image" content="https://www.rdrp-studio.com/galleyfix-web/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#03172A">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icono_32.png">
+<link rel="apple-touch-icon" href="img/icono_180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{--abyss:#03172A;--navy:#06263A;--deep:#082E47;--panel:#0B3654;--line:rgba(150,210,235,.15);
+--text:#EAF4F8;--mute:#A9C3D1;--dim:#7E9DB0;--sea:#4FC8CC;--gold:#E9B949;--warn:#F0A14A;
+--fd:'Barlow Condensed','Arial Narrow',Arial,sans-serif;--fb:'Barlow',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--abyss);color:var(--text);font-family:var(--fb);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{position:sticky;top:0;z-index:10;background:rgba(3,23,42,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-family:var(--fd);font-weight:800;letter-spacing:.08em;font-size:22px}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand b{color:var(--gold);font-weight:800}
+.top .sp{flex:1}
+.top nav a{color:var(--mute);text-decoration:none;font-weight:600;font-size:15px}
+.top nav a:hover{color:var(--text)}
+.langs{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.langs a{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mute);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.04em}
+.langs a:hover{color:var(--text);border-color:var(--sea)}
+.langs a.current{background:var(--gold);border-color:var(--gold);color:#132331}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+footer a{color:var(--mute)}
+
+.top .langs{display:none}
+@media(min-width:760px){.top .langs{display:flex}}
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 520px at 75% -10%,#0E4B6B 0%,rgba(14,75,107,0) 60%),linear-gradient(180deg,var(--navy),var(--abyss))}
+.hero svg.iso{position:absolute;inset:0;width:100%;height:100%;opacity:.22;pointer-events:none}
+.hero .wrap{position:relative;padding-top:56px;padding-bottom:40px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-family:var(--fd);font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sea);font-size:15px}
+.kicker::before{content:"";width:28px;height:2px;background:var(--sea)}
+h1{font-family:var(--fd);font-weight:800;font-size:clamp(44px,8vw,86px);line-height:.95;margin:14px 0 16px;letter-spacing:-.005em;text-wrap:balance}
+.lead{font-size:clamp(18px,2.3vw,22px);color:var(--mute);max-width:640px;margin:0 0 26px;text-wrap:pretty}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:38px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.play{background:var(--gold);color:#10202D}
+.btn.play:hover{background:#F3C960}
+.btn.store{background:#000;color:#fff;border:1px solid rgba(255,255,255,.3);cursor:default}
+.btn.store img{width:22px;height:22px;border-radius:5px}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--sea)}
+.btn svg{width:18px;height:18px}
+.heroimg{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8),0 0 0 6px rgba(79,200,204,.05)}
+.heroimg img{width:100%;height:auto;aspect-ratio:1024/500}
+section{padding:72px 0}
+h2{font-family:var(--fd);font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1;margin:0 0 30px;text-wrap:balance}
+.intro{padding:72px 0 8px}
+.intro h2{margin:0}
+.feat{padding:56px 0;border-bottom:1px solid var(--line)}
+.feat:nth-of-type(even){background:linear-gradient(180deg,rgba(8,46,71,.35),rgba(8,46,71,.15))}
+.feat .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 56px;align-items:center}
+.feat.rev .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.feat.rev .txt{order:2}
+.num{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.num .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(79,200,204,.12);color:var(--sea)}
+.num .ic svg{width:24px;height:24px}
+.num span{font-family:var(--fd);font-weight:700;letter-spacing:.14em;color:var(--dim);font-size:15px}
+.feat h3{font-family:var(--fd);font-weight:800;font-size:clamp(30px,4.2vw,44px);line-height:1.02;margin:0 0 14px;text-wrap:balance}
+.feat p{margin:0 0 10px;color:var(--mute);font-size:18px;max-width:520px;text-wrap:pretty}
+.feat .big{font-family:var(--fd);font-weight:800;font-size:clamp(72px,10vw,120px);line-height:.85;color:var(--gold);margin:4px 0 10px}
+.phones{display:flex;justify-content:center;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--panel) transparent}
+.phones figure{flex:0 1 190px;min-width:0;margin:0;text-align:center;scroll-snap-align:center}
+.phones img{width:100%;height:auto;aspect-ratio:420/814;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.phones figcaption{margin-top:8px;font-weight:600;color:var(--dim);font-size:14px}
+@media(max-width:820px){
+ .feat .wrap,.feat.rev .wrap{grid-template-columns:1fr}
+ .feat.rev .txt{order:0}
+ .phones{justify-content:flex-start;margin:0 -16px;padding-left:16px;padding-right:16px}
+ .phones{gap:12px}
+ .phones figure{flex:0 0 min(41vw,210px)}
+ .phones.n1,.phones.n2{justify-content:center}
+ .phones.n1{justify-content:center}
+}
+.priv{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--navy)}
+.priv .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.priv h2{margin:0 0 8px}
+.priv p{margin:0;color:var(--mute);font-size:18px}
+.notes{padding:48px 0 30px}
+.warn{border-left:3px solid var(--warn);background:rgba(240,161,74,.08);padding:14px 18px;border-radius:0 12px 12px 0;color:var(--text);margin:0 0 26px;font-size:16px}
+.warn b{color:var(--warn)}
+.notes h3{font-family:var(--fd);font-size:20px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:0 0 6px}
+.notes p{margin:0;color:var(--mute);font-size:15px}
+
+.gp-badge{display:inline-block;line-height:0;text-decoration:none;vertical-align:middle}.gp-badge img{height:54px;width:auto;display:block}
+.heroimg img{aspect-ratio:1672/941}
+.feat.solo .wrap{grid-template-columns:1fr}
+.feat.solo p{max-width:760px}
+.docs{display:flex;gap:18px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+.docs figure{margin:0;text-align:center;flex:0 1 300px}
+.docs figure.land{flex-basis:420px}
+.docs img{width:100%;height:auto;border-radius:6px;background:#fff;box-shadow:0 18px 40px -12px rgba(0,0,0,.6)}
+.docs figcaption{margin-top:10px;font-weight:600;color:var(--dim);font-size:14px}
+.plans{padding:64px 0;border-bottom:1px solid var(--line)}
+.plans h2{margin:0 0 26px}
+.plans .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.plan{background:var(--deep);border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.plan.pro{border-color:rgba(233,185,73,.55);background:linear-gradient(180deg,rgba(233,185,73,.10),rgba(233,185,73,.02)),var(--deep)}
+.plan h3{font-family:var(--fd);font-weight:800;font-size:28px;margin:0 0 12px}
+.plan.pro h3{color:var(--gold)}
+.plan ul{margin:0;padding:0;list-style:none}
+.plan li{padding:6px 0 6px 28px;position:relative;color:var(--mute)}
+.plan li::before{content:"";position:absolute;left:4px;top:13px;width:12px;height:7px;border-left:2px solid var(--sea);border-bottom:2px solid var(--sea);transform:rotate(-45deg)}
+.plan.pro li::before{border-color:var(--gold)}
+.plans .note{margin:18px 0 0;color:var(--dim)}
+.lang{position:relative}.lang-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;color:var(--mute);font-weight:600;font-size:14px;border:1px solid var(--line)}.lang-btn:hover{color:var(--text)}.lang .flag{display:inline-flex;border-radius:3px;overflow:hidden;line-height:0}.lang-menu{position:absolute;top:calc(100% + 8px);right:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:180px;box-shadow:0 20px 40px rgba(0,0,0,.5);z-index:35}.lang-menu a{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:8px;font-size:14.5px;color:var(--text);text-decoration:none}.lang-menu a:hover,.lang-menu a[aria-current]{background:rgba(233,185,73,.14)}@media(max-width:560px){.lang-btn .lname{display:none}.top nav{display:none}}</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="fr.html"><img src="img/icono_180.png" alt="" width="34" height="34"><span>GALLEY<b>FIX</b></span></a>
+  <div class="sp"></div>
+  <nav><a href="galleyfix-privacidad-fr.html">Confidentialité</a></nav>
+  <div class="lang"><button class="lang-btn" id="lang-btn" type="button" aria-haspopup="true" aria-expanded="false"><span class="flag"><svg width="20" height="14" viewBox="0 0 30 20"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></span><span class="lname">Français</span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="lang-menu" id="lang-menu" hidden><a href="index.html" hreflang="es" lang="es" data-lang="es"><span class="flag"><svg width="20" height="14" viewBox="0 0 30 20"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></span><span>Español</span></a><a href="en.html" hreflang="en" lang="en" data-lang="en"><span class="flag"><svg width="20" height="14" viewBox="0 0 30 20"><rect width="30" height="20" fill="#00247d"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#fff" stroke-width="4"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#cf142b" stroke-width="2"/><path d="M15,0 V20 M0,10 H30" stroke="#fff" stroke-width="6"/><path d="M15,0 V20 M0,10 H30" stroke="#cf142b" stroke-width="3"/></svg></span><span>English</span></a><a href="de.html" hreflang="de" lang="de" data-lang="de"><span class="flag"><svg width="20" height="14" viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#DD0000"/><rect y="13.33" width="30" height="6.67" fill="#FFCE00"/></svg></span><span>Deutsch</span></a><a href="fr.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="page"><span class="flag"><svg width="20" height="14" viewBox="0 0 30 20"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></span><span>Français</span></a><a href="it.html" hreflang="it" lang="it" data-lang="it"><span class="flag"><svg width="20" height="14" viewBox="0 0 30 20"><rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#CE2B37"/></svg></span><span>Italiano</span></a><a href="pt.html" hreflang="pt" lang="pt" data-lang="pt"><span class="flag"><svg width="20" height="14" viewBox="0 0 30 20"><rect width="30" height="20" fill="#DA291C"/><rect width="12" height="20" fill="#046A38"/><circle cx="12" cy="10" r="4" fill="#FFCC00" stroke="#046A38" stroke-width="0.6"/></svg></span><span>Português</span></a></div></div>
+</div></div>
+
+<header class="hero">
+  <svg class="iso" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#4FC8CC" stroke-width="1"><path d="M-50 120 C 250 60, 420 200, 700 130 S 1050 40, 1260 150" opacity="0.90"/><path d="M-50 175 C 250 115, 420 255, 700 185 S 1050 95, 1260 205" opacity="0.83"/><path d="M-50 230 C 250 170, 420 310, 700 240 S 1050 150, 1260 260" opacity="0.76"/><path d="M-50 285 C 250 225, 420 365, 700 295 S 1050 205, 1260 315" opacity="0.69"/><path d="M-50 340 C 250 280, 420 420, 700 350 S 1050 260, 1260 370" opacity="0.62"/><path d="M-50 395 C 250 335, 420 475, 700 405 S 1050 315, 1260 425" opacity="0.55"/><path d="M-50 450 C 250 390, 420 530, 700 460 S 1050 370, 1260 480" opacity="0.48"/><path d="M-50 505 C 250 445, 420 585, 700 515 S 1050 425, 1260 535" opacity="0.41"/><path d="M-50 560 C 250 500, 420 640, 700 570 S 1050 480, 1260 590" opacity="0.34"/><path d="M-50 615 C 250 555, 420 695, 700 625 S 1050 535, 1260 645" opacity="0.27"/></svg>
+  <div class="wrap">
+    <div class="kicker">Avitaillement et cuisine à bord</div>
+    <h1>La cambuse de votre bateau, sous contrôle.</h1>
+    <p class="lead">GALLEYFIX calcule les courses de chaque croisière selon l'équipage et les jours, planifie les repas et vous dit ce qu'il y a à bord et où c'est rangé.</p>
+    <div class="ctas">
+      <a class="gp-badge" href="https://play.google.com/store/apps/details?id=com.rdrp.galleyfix" target="_blank" rel="noopener"><img src="img/badges/google-play-fr.svg" alt="Disponible sur Google Play" width="182" height="54"></a>
+      <a class="btn ghost" href="#funciones">Voir les fonctions</a>
+    </div>
+    <div class="heroimg"><img src="img/hero-fr.webp" width="1672" height="941" alt="GALLEYFIX"></div>
+  </div>
+</header>
+
+<section class="intro" id="funciones"><div class="wrap"><h2>Tout ce qu'il faut pour bien manger à bord</h2></div></section>
+<section class="feat"><div class="wrap"><div class="txt"><div class="num"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13"/><path d="M12 4l7 11h-7"/><path d="M11 6 5 15h6"/><path d="M2 19c2.5 0 2.5-1.5 5-1.5S9.5 19 12 19s2.5-1.5 5-1.5 2.5 1.5 5 1.5"/></svg></div><span>01</span></div><h3>Une croisière, tout est calculé</h3><p>Indiquez le nombre de jours, qui vient et avec quel appétit, et GALLEYFIX calcule les courses en paquets entiers. Il vérifie si l'eau des réservoirs et le gaz suffiront, et signale les allergies de l'équipage et les produits frais qui ne tiendront pas jusqu'au jour prévu.</p><p>Et la liste « À apporter », pour que chaque équipier sache quoi prendre de chez lui.</p></div><div class="phones n3"><figure><img src="img/fr/01.webp" width="420" height="814" loading="lazy" alt="Croisière"><figcaption>Croisière</figcaption></figure><figure><img src="img/fr/16.webp" width="420" height="814" loading="lazy" alt="Alertes"><figcaption>Alertes</figcaption></figure><figure><img src="img/fr/14.webp" width="420" height="814" loading="lazy" alt="À apporter"><figcaption>À apporter</figcaption></figure></div></div></section>
+<section class="feat rev"><div class="wrap"><div class="txt"><div class="num"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14h3M8 17h6"/></svg></div><span>02</span></div><h3>Les repas jour par jour</h3><p>Petit-déjeuner, déjeuner, dîner, goûter et quart de nuit, avec plusieurs plats par repas : des recettes ou des produits prêts à manger, comme des fruits ou un yaourt. Marquez les repas à terre et les repas de réserve pour le mauvais temps.</p><p>Enregistrez des plans, comme « Week-end dans la crique », et chargez-les dans la croisière voulue.</p></div><div class="phones n3"><figure><img src="img/fr/02.webp" width="420" height="814" loading="lazy" alt="Repas"><figcaption>Repas</figcaption></figure><figure><img src="img/fr/10.webp" width="420" height="814" loading="lazy" alt="Plats d&#x27;un repas"><figcaption>Plats d'un repas</figcaption></figure><figure><img src="img/fr/11.webp" width="420" height="814" loading="lazy" alt="Plans enregistrés"><figcaption>Plans enregistrés</figcaption></figure></div></div></section>
+<section class="feat"><div class="wrap"><div class="txt"><div class="num"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.4 11h10.8L21 8H6.2"/></svg></div><span>03</span></div><h3>Des courses avec les prix</h3><p>La liste se fait toute seule, par catégories, en déduisant ce qui est déjà à bord. Chaque ligne avec sa quantité et son prix, et le total en bas. En faisant les courses, vous notez ce que ça a coûté, et une fois clôturées, elles passent dans l'historique avec la date et le magasin.</p><p>Pour vous ravitailler au port sans croisière, il y a la liste libre.</p></div><div class="phones n3"><figure><img src="img/fr/03.webp" width="420" height="814" loading="lazy" alt="Liste de courses"><figcaption>Liste de courses</figcaption></figure><figure><img src="img/fr/12.webp" width="420" height="814" loading="lazy" alt="Liste libre"><figcaption>Liste libre</figcaption></figure><figure><img src="img/fr/13.webp" width="420" height="814" loading="lazy" alt="Historique"><figcaption>Historique</figcaption></figure></div></div></section>
+<section class="feat rev"><div class="wrap"><div class="txt"><div class="num"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 11h16M10 7h4M10 15h4"/></svg></div><span>04</span></div><h3>Cambuse et rangement</h3><p>Ce que vous achetez arrive dans la cambuse « à ranger », regroupé par son rangement habituel : réfrigérateur, coffre avant, sous les banquettes… Une touche et c'est rangé. La vue par date vous montre quoi consommer en premier.</p></div><div class="phones n2"><figure><img src="img/fr/04.webp" width="420" height="814" loading="lazy" alt="Par rangement"><figcaption>Par rangement</figcaption></figure><figure><img src="img/fr/09.webp" width="420" height="814" loading="lazy" alt="Par date"><figcaption>Par date</figcaption></figure></div></div></section>
+<section class="feat"><div class="wrap"><div class="txt"><div class="num"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10"/><path d="M17 3c-2 2-2 6 0 8v10"/></svg></div><span>05</span></div><h3>Recettes du bord</h3><p>Vos recettes avec photo, ingrédients par personne, préparation et infos pour le bateau : par quel état de mer on peut cuisiner, four ou autocuiseur, à préparer au port ou faisable à l'eau de mer. Le coût par portion et les allergènes sont calculés pour vous.</p><p>Le mode cuisine guide pas à pas, avec minuteur et écran toujours allumé.</p></div><div class="phones n3"><figure><img src="img/fr/05.webp" width="420" height="814" loading="lazy" alt="Recettes"><figcaption>Recettes</figcaption></figure><figure><img src="img/fr/06.webp" width="420" height="814" loading="lazy" alt="Fiche recette"><figcaption>Fiche recette</figcaption></figure><figure><img src="img/fr/07.webp" width="420" height="814" loading="lazy" alt="Mode cuisine"><figcaption>Mode cuisine</figcaption></figure></div></div></section>
+<section class="feat rev"><div class="wrap"><div class="txt"><div class="num"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M8 8v8M11 8v8M14 8v8M17 8v8"/></svg></div><span>06</span></div><h3>Lecteur de codes-barres</h3><p>Avec GALLEYFIX Pro, scannez le code de l'emballage et Open Food Facts vous donne le nom, le groupe, le conditionnement et les allergènes. Il lit aussi les étiquettes de poids du magasin. Le code est enregistré : la fois suivante, il est reconnu instantanément.</p></div><div class="phones n2"><figure><img src="img/fr/08.webp" width="420" height="814" loading="lazy" alt="Lecteur"><figcaption>Lecteur</figcaption></figure><figure><img src="img/fr/15.webp" width="420" height="814" loading="lazy" alt="Fiche produit"><figcaption>Fiche produit</figcaption></figure></div></div></section>
+<section class="feat"><div class="wrap"><div class="txt"><div class="num"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></div><span>07</span></div><h3>Pensée pour votre bateau</h3><p>La cuisine, le réfrigérateur, les réservoirs d'eau et les bouteilles de gaz de votre bateau, vos rangements et votre équipage habituel. Unités métriques ou impériales, votre devise et une sauvegarde pour changer de téléphone.</p></div><div class="phones n2"><figure><img src="img/fr/18.webp" width="420" height="814" loading="lazy" alt="Réglages"><figcaption>Réglages</figcaption></figure><figure><img src="img/fr/17.webp" width="420" height="814" loading="lazy" alt="GALLEYFIX Pro"><figcaption>GALLEYFIX Pro</figcaption></figure></div></div></section>
+
+<section class="plans"><div class="wrap"><h2>Gratuit ou Pro, sans abonnement</h2><div class="grid"><div class="plan"><h3>Gratuit</h3><ul><li>Croisière et courses calculées, avec contrôle de l'eau et du gaz</li><li>Repas jour par jour et plans enregistrés</li><li>Recettes, mode cuisine et cambuse</li><li>Historique des courses et sauvegarde</li></ul></div><div class="plan pro"><h3>GALLEYFIX Pro · achat unique</h3><ul><li>Lecteur de codes-barres avec Open Food Facts</li><li>Liste de courses et repas en PDF</li><li>Partager vos recettes avec d'autres bateaux</li><li>Coût par portion et budget des courses</li><li>Dupliquer une croisière précédente</li></ul></div></div><p class="note">En français, anglais, espagnol, allemand, italien et portugais.</p></div></section>
+
+<section class="priv"><div class="wrap">
+  <div><h2>Vos données vous appartiennent</h2><p>Sans compte, sans publicité et sans analyse. Tout reste sur votre téléphone.</p></div>
+  <a class="btn ghost" href="galleyfix-privacidad-fr.html">Lire la politique de confidentialité →</a>
+</div></section>
+
+<div class="notes"><div class="wrap">
+  <p class="warn"><b>Avertissement :</b> les quantités sont des estimations selon l'équipage et les jours : vérifiez la liste avant d'appareiller. Les allergènes dépendent des données que vous saisissez ou d'Open Food Facts ; vérifiez toujours l'étiquette du produit.</p>
+  <h3>Données produits</h3>
+  <p>Informations produits d'Open Food Facts, sous licence Open Database License (ODbL).</p>
+</div></div>
+
+<footer><div class="wrap">
+  <span>© 2026 <a href="https://www.rdrp-studio.com/">RDRP Studio</a> · Une app de RDRP Studio</span>
+  <a href="galleyfix-privacidad-fr.html">Politique de confidentialité</a>
+  <a href="https://www.rdrp-studio.com/?app=galleyfix#contacto">Contact</a>
+  <ul class="langs"><li><a href="index.html" hreflang="es" lang="es" data-lang="es">ES</a></li><li><a href="en.html" hreflang="en" lang="en" data-lang="en">EN</a></li><li><a href="de.html" hreflang="de" lang="de" data-lang="de">DE</a></li><li><a href="fr.html" hreflang="fr" lang="fr" data-lang="fr" class=current aria-current=page>FR</a></li><li><a href="it.html" hreflang="it" lang="it" data-lang="it">IT</a></li><li><a href="pt.html" hreflang="pt" lang="pt" data-lang="pt">PT</a></li></ul>
+</div></footer>
+<script>
+document.querySelectorAll('.langs a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('galleyfix-lang',a.dataset.lang)}catch(e){}})});
+</script>
+<script>
+(function(){var b=document.getElementById('lang-btn'),m=document.getElementById('lang-menu');if(!b||!m)return;
+function close(){m.hidden=true;b.setAttribute('aria-expanded','false');}
+b.addEventListener('click',function(e){e.stopPropagation();m.hidden=!m.hidden;b.setAttribute('aria-expanded',String(!m.hidden));});
+document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('galleyfix-lang',a.dataset.lang)}catch(e){}});});})();
+</script>
+</body>
+</html>
