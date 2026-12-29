@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/icono_32.png">
 <link rel="apple-touch-icon" href="img/icono_180.png">
 <script>
-(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=localStorage.getItem('galleyfix-lang');
+(function(){try{if(/bot|crawl|spider|slurp|mediapartners|inspectiontool|lighthouse/i.test(navigator.userAgent))return;var q=new URLSearchParams(location.search).get('lang');var s=localStorage.getItem('galleyfix-lang');
 var l=q||s||((navigator.languages&&navigator.languages[0])||navigator.language||'es').slice(0,2).toLowerCase();
 if(['en','de','fr','it','pt'].indexOf(l)>=0){location.replace(l+'.html');}}catch(e){}})();
 </script>
